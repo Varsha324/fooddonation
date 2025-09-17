@@ -1,0 +1,148 @@
+/* AllDonationsPage.css */
+
+.all-donations-wrapper {
+  padding: 2rem;
+  background-color: #f9fafc;
+  min-height: 100vh;
+}
+
+.all-donations-wrapper h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1.2rem;
+  color: #333;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.filters input,
+.filters select {
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+/* Table */
+.donations-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.donations-table thead {
+  background-color: #f1f3f5;
+}
+
+.donations-table th,
+.donations-table td {
+  padding: 12px 16px;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.donations-table th {
+  font-weight: 600;
+  color: #555;
+}
+
+.donations-table tbody tr {
+  border-top: 1px solid #eee;
+  transition: background 0.2s ease;
+}
+
+.donations-table tbody tr:hover {
+  background: #f9f9f9;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.status-approved {
+  background-color: #e6f7ee;
+  color: #1d9245;
+}
+
+.status-rejected {
+  background-color: #fdeaea;
+  color: #d93025;
+}
+
+.status-pending {
+  background-color: #fff6db;
+  color: #a17400;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  font-size: 0.85rem;
+  padding: 6px 12px;
+  transition: background 0.2s ease;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-approve {
+  background-color: #1d9245;
+  color: #fff;
+}
+
+.btn-approve:hover {
+  background-color: #157a37;
+}
+
+.btn-reject {
+  background-color: #d93025;
+  color: #fff;
+}
+
+.btn-reject:hover {
+  background-color: #b1241a;
+}
+
+.btn-nav {
+  background-color: #eee;
+  color: #333;
+}
+
+.btn-nav:hover {
+  background-color: #ddd;
+}
+
+/* Pagination */
+.pagination {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pagination p {
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.pagination .controls {
+  display: flex;
+  gap: 0.5rem;
+}

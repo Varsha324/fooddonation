@@ -1,0 +1,147 @@
+/* ========== User Home ========== */
+.home-wrapper {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ---------- Hero Section ---------- */
+.hero-section {
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  color: #fff;
+  padding: 3rem 2rem;
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 2.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.hero-title {
+  margin: 0 0 1rem;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.hero-subtitle {
+  margin: 0 0 2rem;
+  font-size: 1.2rem;
+}
+
+.primary-btn {
+  background: #fff;
+  color: #ff6a00;
+  border: none;
+  padding: 0.9rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.primary-btn:hover {
+  background: #f1f1f1;
+  transform: translateY(-3px);
+}
+
+/* ---------- Cards Section ---------- */
+.home-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.card {
+  background: #fff;
+  padding: 1.8rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.card-title {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #ff6a00;
+  margin-bottom: 0.6rem;
+}
+
+.card p {
+  color: #666;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+/* ---------- Impact Section ---------- */
+.impact-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.impact-card {
+  background: #fff;
+  padding: 1.8rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease;
+}
+.impact-card:hover {
+  transform: translateY(-5px);
+}
+
+.impact-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: #fff;
+}
+
+.bg-orange { background: #ff6a00; }
+.bg-pink { background: #ee0979; }
+.bg-green { background: #1cc88a; }
+
+.impact-card h4 {
+  margin: 0.6rem 0;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.impact-card p {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+/* ---------- Animations ---------- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .hero-title { font-size: 2rem; }
+  .hero-subtitle { font-size: 1rem; }
+  .primary-btn { font-size: 1rem; padding: 0.7rem 1.5rem; }
+}
+
+@media (max-width: 480px) {
+  .hero-title { font-size: 1.7rem; }
+  .hero-subtitle { font-size: 0.9rem; }
+  .primary-btn { font-size: 0.9rem; padding: 0.6rem 1.2rem; }
+}

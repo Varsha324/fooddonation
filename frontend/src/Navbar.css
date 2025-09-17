@@ -1,0 +1,72 @@
+/* Navbar styles */
+.navbar-header {
+  background: linear-gradient(to right, #a6179c, #ff8c00);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  color: white;
+}
+
+.navbar-title-single {
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  white-space: nowrap;
+}
+
+/* Smaller Hamburger Button */
+.menu-toggle-right {
+  font-size: 22px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* Sidebar from Right */
+.full-sidebar.right {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  height: 100vh;
+  width: 250px;
+  background: linear-gradient(to right, #a6179c, #a6179c58);
+  color: white;
+  padding: 60px 20px 20px;
+  transition: right 0.3s ease;
+  z-index: 1000;
+}
+
+.full-sidebar.right.open {
+  right: 0;
+}
+
+.full-sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.full-sidebar li {
+  margin: 20px 0;
+}
+
+.full-sidebar a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logout-btn {
+  background: #ff5c5c;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.logout-btn:hover {
+  background: #e64545;
+}
